@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "246954671188",
+    "project_id": "algebra-f6b61",
+    "storage_bucket": "algebra-f6b61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246954671188:android:29733dea960b5ed21b81c1",
+        "android_client_info": {
+          "package_name": "com.example.mobile_development_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfvlh_FagOW7ecfucfJuGMtjxdwJPLKfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
